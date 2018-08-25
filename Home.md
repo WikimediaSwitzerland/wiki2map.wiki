@@ -1,6 +1,7 @@
 Welcome to Wiki2Map wiki!
 
-This wiki holds documentation for developers.
+This wiki holds documentation for developers. 
 
-[Project description]
+For generic info, see [Project description](Project-description)
+
 
