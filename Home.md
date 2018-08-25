@@ -12,7 +12,7 @@ Here we list general requirements, for knowing in which version they are impleme
 **MUST HAVE**:
 
 1) browser as conceptual map from arbitrary pages in WikiText format
-2) estraction of specific elements from Wikiversity and Vikidia  ( Example:  see [mattruffoni.it](http://www.mattruffoni.it/wikimindmap-master/public/viewmap.php ))
+2) extraction of specific elements from Wikiversity and Vikidia  ( Example:  see [mattruffoni.it](http://www.mattruffoni.it/wikimindmap-master/public/viewmap.php ))
 3) export to maps in FreeMind format
 
 **NICE TO HAVE** (if time allows):
