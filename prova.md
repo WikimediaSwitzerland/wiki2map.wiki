@@ -17,7 +17,7 @@ The goal of this project is to replicate [WikiMindMap](https://github.com/nyfeli
 
 ## Non-functional requirements
 
-**Must have**:
+**MUST HAVE**:
 
 1) static HTML5 page, it should possibly work without server
 2) user documentation as tooltips
