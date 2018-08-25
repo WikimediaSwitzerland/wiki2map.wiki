@@ -1,0 +1,29 @@
+
+
+## Goal
+
+The goal of this project is to replicate [WikiMindMap](https://github.com/nyfelix/wikimindmap), bringing it to HTML5 and adapt it for  projects for kids from wiki system, like Wikiversity and Vikidia
+
+## Functional requirements:
+
+### MUST HAVE:
+1) browser as conceptual map from arbitrary pages in WikiText format
+2) estraction of specific elements from Wikiversity and Vikidia  ( Example:  todo mattruffoni.it)
+3) export to maps in FreeMind format
+
+NICE TO HAVE (if time allows):
+4) support embedding of images and video
+5) website browsable from tablet / smartphone:
+
+## Non-functional requirements
+
+MUST HAVE:
+1) static HTML5 page, it should possibly work without server
+2) user documentation as tooltips
+    - English and Italian
+3) Opensource code, without commercial dependencies
+5) documentazion for developers, commented code
+6) unit test
+
+NICE TO HAVE (if time allows):
+7) ui test
