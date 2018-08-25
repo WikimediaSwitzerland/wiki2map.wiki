@@ -29,4 +29,5 @@ The goal of this project is to replicate [WikiMindMap](https://github.com/nyfeli
 5) unit test
 
 NICE TO HAVE (if time allows):
+
 6) ui test
