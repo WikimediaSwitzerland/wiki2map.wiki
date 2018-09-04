@@ -6,7 +6,9 @@ For generic info, see [Project description](Project-description)
 
 ## Development guidelines
 
-- for each feature you intend to implement, before coding first create an issue and describe the problem. Often this process helps finding further problems. Remember to tag the issue, main tags we use are 
+### think before you code
+
+for each feature you intend to implement, before coding first create an issue and describe the problem. Often this process helps finding further problems. Remember to tag the issue, main tags we use are 
 
     - `enhancement`: new functionality
     - `bug`: fixes a problem
@@ -20,6 +22,9 @@ Format the branch name like `en12-implement-tooltips`, that is, prepend each bra
     - `en` if it is an enhancement
     - `ma` if it is maintenance
     - `bug` if it fixes a bug
+
+### document code
+
 - if you adopt some development practice (i.e. you write scripts for building the project), please write in this wiki how to use it
 - when some feature is yet to be implemented in the code, please raise an explicit error with `TODO` written inside and that references the issue, like 
 
