@@ -6,7 +6,7 @@ For generic info, see [Project description](Project-description)
 
 ## Development guidelines
 
-### think before you code
+### Create issues before coding
 
 for each feature you intend to implement, before coding first create an issue and describe the problem. Often this process helps finding further problems. Remember to tag the issue, main tags we use are 
 
@@ -14,8 +14,9 @@ for each feature you intend to implement, before coding first create an issue an
     - `bug`: fixes a problem
     - `maintenance`: improvements that don't affect functionality, like testing, documentation, performance
 
-- when you do commit, reference the issue you're dealing with a hash followed by the issue , like `improved parser for #1`
-- if possible, create a branch for each issue you're dealing with. After the issue is implemented, merge the branch into master with a commit like `Closes #1`. Once pushed, it will automatically close the issue.
+When you do commit, reference the issue you're dealing with a hash followed by the issue , like `improved parser for #1`
+
+If possible, create a branch for each issue you're dealing with. After the issue is implemented, merge the branch into master with a commit like `Closes #1`. Once pushed, it will automatically close the issue.
 
 Format the branch name like `en12-implement-tooltips`, that is, prepend each branch name with a label for its category, followed by the issue number you're dealing with. Separate words with hyphens.
     Possible labels:
@@ -23,10 +24,11 @@ Format the branch name like `en12-implement-tooltips`, that is, prepend each bra
     - `ma` if it is maintenance
     - `bug` if it fixes a bug
 
-### document code
+### Document code
 
-- if you adopt some development practice (i.e. you write scripts for building the project), please write in this wiki how to use it
-- when some feature is yet to be implemented in the code, please raise an explicit error with `TODO` written inside and that references the issue, like 
+If you adopt some development practice (i.e. you write scripts for building the project), please write in this wiki how to use it
+
+When some feature is yet to be implemented in the code, please raise an explicit error with `TODO` written inside and that references the issue, like 
 
 ```javascript
 throw "TODO IMPLEMENT ME (ISSUE #3)";
